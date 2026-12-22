@@ -1,0 +1,14 @@
+{
+  "name": "ezra-omniroute",
+  "owner": {
+    "name": "EZRA"
+  },
+  "plugins": [
+    {
+      "name": "omniroute",
+      "source": "./plugins/omniroute",
+      "description": "Connect Claude Code to a local OmniRoute gateway via MCP.",
+      "version": "1.0.0"
+    }
+  ]
+}
